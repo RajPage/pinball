@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://ccl3i7en77euu"]
+
+[node name="MainGame" type="Node" unique_id=995002920]
+process_mode = 3
+
+[node name="Systems" type="Node" parent="." unique_id=214997523]
+
+[node name="World" type="Node2D" parent="Systems" unique_id=1205192518]
+process_mode = 1
+
+[node name="LevelRoot" type="Node2D" parent="Systems/World" unique_id=1528464874]
+unique_name_in_owner = true
+
+[node name="EntityRoot" type="Node2D" parent="Systems/World" unique_id=1688921659]
+unique_name_in_owner = true
+
+[node name="EffectRoot" type="Node2D" parent="Systems/World" unique_id=1726280290]
+unique_name_in_owner = true
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=1644143927]
+process_mode = 1
+layer = 10
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=1374595855]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1851814392]
+process_mode = 2
+layer = 20
+
+[node name="PauseRoot" type="Control" parent="PauseLayer" unique_id=1271536320]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TransitionLayer" type="CanvasLayer" parent="." unique_id=235042357]
+process_mode = 3
+layer = 100
+
+[node name="TransitionRoot" type="Control" parent="TransitionLayer" unique_id=2072222509]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DebugLayer" type="CanvasLayer" parent="." unique_id=996766129]
+process_mode = 3
+layer = 128
+
+[node name="DebugRoot" type="Control" parent="DebugLayer" unique_id=90148544]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
